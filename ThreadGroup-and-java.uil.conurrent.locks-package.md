@@ -14,10 +14,12 @@ A thread has to wait infinite amount of time to aquire a lock on synchronized me
 To replace this we have java.util.concurrent.locks package .
 In this if there is lock we get lock for a thread else it will wait specified amount of time and goes with alternate implementation
 
-boolean tryLock(): Using this we can avoid deadlock because Thread never enters to waiting state because we have alternate operations if no lock exist .
-boolean tryLock(long time, TimeUnit);
+Lock is a interface and ReentrantLock is implementation of interface having below methods
+
+-->boolean tryLock(): Using this we can avoid deadlock because Thread never enters to waiting state because we have alternate operations if no lock exist .
+-->boolean tryLock(long time, TimeUnit);
 TimeUnit exist in java.util.concurrent package .
 if(l.tryLock()){l.lock() and //do safe operations}else{do alternate operations}
 
-void lockInterrutably() :Acquires lock if available and not interrupted by any other thread
-void unlock() : it release the lock . I t raises IllegalMonitorStateException if current thread has no lock
+-->void lockInterrutably() :Acquires lock if available and not interrupted by any other thread
+-->void unlock() : it release the lock . I t raises IllegalMonitorStateException if current thread has no lock
