@@ -4,6 +4,7 @@ ThreadGroup t = new ThreadGroup(String name);   Include sub threadsgroups inside
 ThreadGroup is used to do operations collectively on all threads belong to ThreadGroup like set maxpriority or minpriroity
 
 Thread t = new Thread(ThredGroup ref,String name); -- now thred is part of new ref .ThreadGroup is part of java.lang package
+
 JAVA.util.concurrent.locks package introduced to overcome synchronized method/block problems .
 
 Disadvantages of Synchronized keyword
