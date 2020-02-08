@@ -20,4 +20,4 @@ TimeUnit exist in java.util.concurrent package .
 if(l.tryLock()){l.lock() and //do safe operations}else{do alternate operations}
 
 void lockInterrutably() :Acquires lock if available and not interrupted by any other thread
-void unlock() : it release the lock .
+void unlock() : it release the lock . I t raises IllegalMonitorStateException if current thread has no lock
