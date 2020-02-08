@@ -4,3 +4,10 @@ ThreadGroup t = new ThreadGroup(String name);   Include sub threadsgroups inside
 ThreadGroup is used to do operations collectively on all threads belong to ThreadGroup like set maxpriority or minpriroity
 
 Thread t = new Thread(ThredGroup ref,String name); -- now thred is part of new ref .ThreadGroup is part of java.lang package
+
+Disadvantages of Synchronized keyword
+-------------------------------------
+A thread has to wait infinite amount of time to aquire a lock on synchronized method or block . This situation leads to deadlock .This concept can be applied only inside a method for specific block or on method but not collectively into multiple methods . In Synchronized block we no longer get number of threads waiting for lock on that block .
+
+To replace this we have java.util.concurrent.locks package .
+In this if there is lock we get lock for a thread else it will wait specified amount of time and goes with alternate implementation
