@@ -11,3 +11,5 @@ A thread has to wait infinite amount of time to aquire a lock on synchronized me
 
 To replace this we have java.util.concurrent.locks package .
 In this if there is lock we get lock for a thread else it will wait specified amount of time and goes with alternate implementation
+
+boolean tryLock();
