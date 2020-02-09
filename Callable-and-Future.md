@@ -22,3 +22,8 @@ invokeAll() : Used to invoke all threads at a time for a particular executorserv
   List<Callable<String>> taskList = Arrays.asList(task1, task2, task3);
 
         List<Future<String>> futures = executorService.invokeAll(taskList);
+
+invokeAny() : Used to invoke all hreads at a time and sends result of fastest callable thread 
+
+ // Returns the result of the fastest callable. (task2 in this case)
+        String result = executorService.invokeAny(Arrays.asList(task1, task2, task3));
