@@ -3,6 +3,12 @@ https://www.javatpoint.com/completablefuture-in-java
 
 It's extension of Future Object introduced in Java 8
 
+supplyAsync(): It complete its job asynchronously. The result of supplier is run by a task from ForkJoinPool.commonPool() as default. The supplyAsync() method returns CompletableFuture on which we can apply other methods.
+
+thenApply(): The method accepts function as an arguments. It returns a new CompletableStage when this stage completes normally. The new stage use as the argument to the supplied function.
+
+join(): the method returns the result value when complete. It also throws a CompletionException (unchecked exception) if completed exceptionally.
+
 thenApply() : callback method : 
 
 CompletableFuture<String> welcomeText = CompletableFuture.supplyAsync(() -> {
