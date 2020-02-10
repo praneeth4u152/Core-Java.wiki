@@ -1,4 +1,7 @@
 https://www.callicoder.com/java-8-completablefuture-tutorial/
+https://www.javatpoint.com/completablefuture-in-java
+
+It's extension of Future Object introduced in Java 8
 
 thenApply() : callback method : 
 
